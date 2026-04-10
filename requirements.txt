@@ -1,0 +1,27 @@
+# Local Volatility Modeling with Neural Networks
+# Python dependencies with version constraints for reproducibility
+
+# Core dependencies
+tensorflow>=2.10.0,<2.17.0    # Neural network framework (CPU and GPU support)
+numpy>=1.21.0,<2.0.0          # Numerical computations
+pandas>=1.1.0                 # Data manipulation (for loading real market data)
+scipy>=1.7.0,<2.0.0           # Scientific computing (interpolation, statistics)
+matplotlib>=3.5.0,<4.0.0     # Plotting and visualization
+scikit-learn>=1.0.0,<2.0.0    # Machine learning tools (KDE for PDF analysis)
+tqdm>=4.50.0                  # Progress bars
+
+# Optional but recommended
+# seaborn>=0.11.0             # Enhanced plotting styles
+
+# Development dependencies (optional)
+# pytest>=7.0.0               # Testing framework
+# black>=22.0.0               # Code formatting
+# flake8>=4.0.0               # Code linting
+# jupyter>=1.0.0              # Interactive notebooks
+# ipython>=8.0.0              # Enhanced Python shell
+
+# Note: For GPU support, ensure you have CUDA and cuDNN installed
+# See: https://www.tensorflow.org/install/pip#linux
+#
+# For Apple Silicon (M1/M2/M3) Macs:
+# pip install tensorflow-macos tensorflow-metal

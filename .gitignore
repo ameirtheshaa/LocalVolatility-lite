@@ -1,0 +1,28 @@
+# Models & outputs
+*.keras
+*.npz
+*.png
+*.pdf
+*.svg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# TensorFlow
+phi_exact/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Build artifacts
+strip_heavy.sh
