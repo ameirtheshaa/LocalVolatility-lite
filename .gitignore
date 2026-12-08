@@ -26,3 +26,7 @@ Thumbs.db
 
 # Build artifacts
 strip_heavy.sh
+
+# Local-only content
+_to_delete/
+_hold_switch/

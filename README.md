@@ -161,3 +161,9 @@ Contributions are welcome! Feel free to fork the repository, submit issues, or c
 ## License
 
 This project is licensed under the MIT License.
+
+
+
+## Layout
+
+DAX_Tensorflow/, SPX_Tensorflow/, Synthetic_Data_PyTorch/, Synthetic_Data_Tensorflow/, Synthetic_Data_Tensorflow_Advanced/ (source-only experiment folders), requirements.txt, LICENSE. _to_delete/ is local-only (git-ignored; retired material is moved, not deleted). Work on main; no worktrees.
